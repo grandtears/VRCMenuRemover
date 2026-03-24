@@ -1,0 +1,17 @@
+{
+  "name": "MenuRemover.Editor",
+  "rootNamespace": "MenuRemover.Editor",
+  "references": [
+    "MenuRemover.Runtime",
+    "nadena.dev.ndmf",
+    "VRC.SDK3A",
+    "VRC.SDKBase"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "autoReferenced": false
+}

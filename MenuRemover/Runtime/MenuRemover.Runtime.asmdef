@@ -1,0 +1,10 @@
+{
+  "name": "MenuRemover.Runtime",
+  "rootNamespace": "MenuRemover",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "autoReferenced": true
+}
